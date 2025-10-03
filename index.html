@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Practice</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="./main.js" defer></script>
+    </head>
+    <body>
+        <select id="color_selector">
+            <option value="">Оберіть колір фону</option>
+            <option value="Gray">Сірий</option>
+            <option value="Green">Зелений</option>
+            <option value="Violet">Фіолетовий</option>
+        </select>
+        <form id="form">
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" placeholder="Введіть ім'я" required>
+            <label for="age">Вік:</label>
+            <input type="number" id="age" placeholder="Введіть вік" required min="1" step="1">
+            <label for="hobby">Хобі:</label>
+            <input type="text" id="hobby" placeholder="Введіть хобі">
+            <label for="experience">Роки досвіду:</label>
+            <input type="number" id="experience" placeholder="Введіть досвід" min="0">
+        </form>
+        <button id="script_run_button">Виконати скрипт</button>
+        
+        <div id="result_div" style="display: none;"></div>
+    </body>
+</html>
